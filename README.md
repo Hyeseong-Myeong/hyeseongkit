@@ -2,7 +2,8 @@
 
 여러 AI 서비스(Claude / Claude Code / Codex / Antigravity / 로컬 모델)를 오가며 **하나의 작업을 이어서** 하기 위한 개인용 CLI 허브. 첫 번째 기능은 **세션 영속화**다.
 
-> **상태: 허브·CLI·Claude Code 어댑터 구현 완료, 배포 준비 중.**
+> **상태: 허브·CLI·Claude Code 어댑터 구현 완료, NAS 배포 및 운영 중.**
+> 2026-08-14 재부팅 생존까지 검증했다 — [런북 §8-4](docs/nas_deploy_runbook.md).
 > 볼트 렌더용 livesync-bridge는 이후 단계(P4)이고, 요약·의미 검색은 아직 없다.
 
 ## 문제
